@@ -1,4 +1,4 @@
-# Sales Automation & Master Data System for MSME Peyek Goyang
+# Freelance Build Sales Data Management & Monitoring Dashboard
 
 ![Project Status](https://img.shields.io/badge/Project%20Status-Completed-brightgreen)
 ![Tools](https://img.shields.io/badge/Tools-Microsoft%20Excel%20%7C%20Advanced%20Formulas%20%7C%20Pivot%20Table-blue)
@@ -17,8 +17,10 @@ This manual process posed several critical bottlenecks:
 
 | Before (Manual Records) | After (Structured Excel System) |
 | :---: | :---: |
-| Manual, unstructured records, high risk of duplication & price errors. | Structured relational database system in Excel, with Product Master & Customer Master as Single Source of Truth, automated formulas, and interactive dashboard. |
-|<img width="1280" height="720" alt="before" src="https://github.com/user-attachments/assets/b82cab3f-cbe8-4371-9d6c-e32914a9cf8f" />| https://github.com/user-attachments/assets/36f3f3bb-3a63-4247-ad18-437f43940213|
+| Manual, unstructured records, high risk of duplication & price errors. | 
+|<img width="1280" height="720" alt="before" src="https://github.com/user-attachments/assets/b82cab3f-cbe8-4371-9d6c-e32914a9cf8f" />|
+| Structured relational database system in Excel, with Product Master & Customer Master as Single Source of Truth, automated formulas, and interactive dashboard. |
+| https://github.com/user-attachments/assets/36f3f3bb-3a63-4247-ad18-437f43940213|
 
 ---
 
