@@ -15,10 +15,10 @@ This manual process posed several critical bottlenecks:
 
 ## Transformation: Before vs After
 
-| Before (Manual Records) | After (Structured Excel System) |
-| :---: | :---: |
+| Before (Manual Records) | 
 | Manual, unstructured records, high risk of duplication & price errors. | 
 |<img width="1280" height="720" alt="before" src="https://github.com/user-attachments/assets/b82cab3f-cbe8-4371-9d6c-e32914a9cf8f" />|
+| After (Structured Excel System) |
 | Structured relational database system in Excel, with Product Master & Customer Master as Single Source of Truth, automated formulas, and interactive dashboard. |
 | https://github.com/user-attachments/assets/36f3f3bb-3a63-4247-ad18-437f43940213|
 
